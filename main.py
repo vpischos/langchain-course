@@ -6,7 +6,6 @@ from openai import AzureOpenAI
 
 load_dotenv()
 
-
 def main():
     print("Hello from langchain-course!")
 
